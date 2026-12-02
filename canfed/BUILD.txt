@@ -1,2 +1,2 @@
-Built from the CanFED Explorer source (commit 1456658) with BASE_PATH=/canfed.
+Built from the CanFED Explorer source (commit 9366eac) with BASE_PATH=/canfed.
 Do not edit by hand: rebuild in the source repo and copy build/ here.
