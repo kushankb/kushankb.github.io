@@ -568,6 +568,17 @@
             <!-- Projects Grid -->
             <section id="projects">
                 <div class="projects-grid">
+                    <!-- Project 12 - CanFED Explorer -->
+                    <div class="project-card" onclick="openModal('project12')">
+                        <div class="project-image">
+                            <img src="assets/images/canfed-card.png" alt="Map of healthy food access across Montréal neighbourhoods" style="width: 100%; height: 100%; object-fit: cover; object-position: top left; border-radius: 8px 8px 0 0;">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Can You Reach Healthy Food Near Home?</h3>
+                            <p class="project-category">Where in Canada is healthy food hardest to reach?</p>
+                        </div>
+                    </div>
+
                     <!-- Project 11 - Canada-US Tariff Checker -->
                     <div class="project-card" onclick="openModal('project11')">
                         <div class="project-image">
@@ -734,6 +745,15 @@
     <script>
         // Project data
         const projects = {
+            project12: {
+                title: "Can You Reach Healthy Food Near Home?",
+                image: "assets/images/canfed-modal.png",
+                description: "Where in Canada is healthy food hardest to reach? This map shows, for every one of Canada\u2019s 57,932 neighbourhoods, whether there is a grocery store, supermarket or produce market within a 1 km walk or a 3 km trip, or only convenience stores and fast food, or nothing at all. It combines Statistics Canada\u2019s Canadian Food Environment Dataset (food outlets as of August 2024) with 2021 Census population: 17.9 million people (48%) live with no grocery store or produce market within walking distance, and 6.6 million (18%) within 3 km. A comparison panel shows that, outside reserves and the North, Indigenous people are about 1.5 times as likely as non-Indigenous people to live beyond 3 km of healthy food retail. Reserves, the territories and Nunavik are left out of that comparison because the store data misses community stores there \u2014 a gap in the data, stated on the map rather than hidden. Search any town, or click a neighbourhood to see which kinds of stores are nearby.",
+                links: [
+                    { text: "Interactive Tool", url: "https://kushankbajaj.com/canfed/" },
+                    { text: "Statistics Canada: Can-FED", url: "https://www150.statcan.gc.ca/n1/en/catalogue/132000012025001" }
+                ]
+            },
             project11: {
                 title: "Canada\u2013US Tariff Checker",
                 image: "assets/images/tariff-checker-modal.png",
